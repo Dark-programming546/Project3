@@ -1,0 +1,116 @@
+body {
+  background: linear-gradient(120deg, #74ebd5 0%, #ACB6E5 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+.calculator {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(52,152,219,0.15);
+  padding: 32px 24px;
+  width: 320px;
+  max-width: 95vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.display {
+  width: 100%;
+  height: 56px;
+  background: #eaf6fb;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  font-size: 2rem;
+  text-align: right;
+  padding: 12px 16px;
+  box-shadow: 0 2px 8px rgba(52,152,219,0.08);
+  color: #222;
+  letter-spacing: 1px;
+  overflow-x: auto;
+}
+.buttons {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+button {
+  background: linear-gradient(90deg, #3498db 70%, #6dd5fa 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.3rem;
+  padding: 16px 0;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(52,152,219,0.10);
+  transition: background 0.2s, transform 0.2s;
+}
+button:active {
+  background: #ffcc00;
+  color: #222;
+  transform: scale(0.97);
+}
+.operator {
+  background: linear-gradient(90deg, #ffcc00 70%, #f6e58d 100%);
+  color: #222;
+  font-weight: bold;
+}
+.equal {
+  background: linear-gradient(90deg, #27ae60 70%, #6dd5fa 100%);
+  color: #fff;
+  font-weight: bold;
+}
+.clear {
+  background: linear-gradient(90deg, #e74c3c 70%, #f6e58d 100%);
+  color: #fff;
+  font-weight: bold;
+}
+.history {
+  width: 100%;
+  min-height: 32px;
+  max-height: 80px;
+  overflow-y: auto;
+  background: #f6f8fa;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  font-size: 1rem;
+  color: #555;
+  text-align: right;
+  padding: 8px 12px;
+  box-shadow: 0 1px 4px rgba(52,152,219,0.05);
+}
+.backspace {
+  background: linear-gradient(90deg, #636e72 70%, #b2bec3 100%);
+  color: #fff;
+  font-weight: bold;
+}
+.error {
+  animation: shake 0.3s;
+  color: #e74c3c !important;
+}
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+@media (max-width: 500px) {
+  .calculator {
+    padding: 18px 6px;
+    width: 98vw;
+  }
+  .display {
+    font-size: 1.3rem;
+    padding: 8px 8px;
+    height: 40px;
+  }
+  button {
+    font-size: 1rem;
+    padding: 10px 0;
+  }
+}
